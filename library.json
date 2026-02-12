@@ -1,0 +1,36 @@
+{
+  "name": "OtaUpdateLibraryWROOM32",
+  "version": "0.1.0",
+  "description": "Over-The-Air (OTA) firmware update handler for ESP32-WROOM-32 with WiFi connectivity",
+  "keywords": [
+    "ota",
+    "over-the-air",
+    "firmware",
+    "update",
+    "esp32",
+    "esp32-wroom-32",
+    "wifi",
+    "arduino-ota"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "ssh://git@codeberg.org/trailcurrent/OtaUpdateLibraryWROOM32.git"
+  },
+  "authors": [
+    {
+      "name": "TrailCurrent"
+    }
+  ],
+  "license": "MIT",
+  "platforms": [
+    "espressif32"
+  ],
+  "frameworks": [
+    "arduino"
+  ],
+  "build": {
+    "flags": [
+      "-I/include"
+    ]
+  }
+}
