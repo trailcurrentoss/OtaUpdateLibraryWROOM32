@@ -27,7 +27,7 @@ Add this library to your PlatformIO `platformio.ini`:
 
 ```ini
 lib_deps =
-    ssh://git@codeberg.org/trailcurrentopensource/OtaUpdateLibraryWROOM32.git
+    git@github.com:trailcurrentoss/OtaUpdateLibraryWROOM32.git
 ```
 
 ## Configuration

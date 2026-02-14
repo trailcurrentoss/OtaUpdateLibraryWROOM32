@@ -14,7 +14,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "ssh://git@codeberg.org/trailcurrentopensource/OtaUpdateLibraryWROOM32.git"
+    "url": "git@github.com:trailcurrentoss/OtaUpdateLibraryWROOM32.git"
   },
   "authors": [
     {
