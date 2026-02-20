@@ -61,10 +61,10 @@ String OtaUpdate::getHostName() {
 }
 
 void OtaUpdate::_connectToWiFi() {
-  _printStatus("Connecting to WiFi network: " + _ssid);
+  _printStatus("Connecting to WiFi network: " + String(_ssid));
 
   WiFi.mode(WIFI_STA);
-  WiFi.begin(_ssid.c_str(), _password.c_str());
+  WiFi.begin(_ssid, _password);
 
   // Wait for connection with timeout
   int connectionAttempts = 0;

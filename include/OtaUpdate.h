@@ -59,8 +59,8 @@ public:
 
 private:
   unsigned long _waitForUploadTime;
-  String _ssid;
-  String _password;
+  const char* _ssid;
+  const char* _password;
 
   // Private helper methods
   void _connectToWiFi();
