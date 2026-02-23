@@ -1,6 +1,6 @@
 # OtaUpdateLibraryWROOM32
 
-Over-The-Air (OTA) firmware update handler for ESP32-WROOM-32 with WiFi connectivity and serial-only status feedback.
+Over-The-Air (OTA) firmware update handler for ESP32-WROOM-32 with WiFi connectivity and serial-only status feedback. Part of the [TrailCurrent](https://trailcurrent.com) open-source vehicle platform.
 
 ## Overview
 
