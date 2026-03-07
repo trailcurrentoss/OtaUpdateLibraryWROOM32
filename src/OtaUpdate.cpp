@@ -43,21 +43,13 @@ void OtaUpdate::waitForOta() {
 }
 
 String OtaUpdate::getHostName() {
-  // Get WiFi hostname
-  String hostname = WiFi.getHostname();
-
-  // If hostname is empty or doesn't match expected format, generate one
-  if (hostname.isEmpty() || !hostname.startsWith("esp32")) {
-    uint8_t mac[6];
-    WiFi.macAddress(mac);
-    // Format: esp32-AABBCC (last 3 bytes of MAC)
-    char hostnameBuffer[16];
-    snprintf(hostnameBuffer, sizeof(hostnameBuffer), "esp32-%02X%02X%02X",
-             mac[3], mac[4], mac[5]);
-    hostname = String(hostnameBuffer);
-  }
-
-  return hostname;
+  uint8_t mac[6];
+  WiFi.macAddress(mac);
+  // Consistent esp32-XXYYZZ format from last 3 MAC bytes
+  char hostnameBuffer[16];
+  snprintf(hostnameBuffer, sizeof(hostnameBuffer), "esp32-%02X%02X%02X",
+           mac[3], mac[4], mac[5]);
+  return String(hostnameBuffer);
 }
 
 void OtaUpdate::_connectToWiFi() {
