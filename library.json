@@ -1,6 +1,6 @@
 {
   "name": "OtaUpdateLibraryWROOM32",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Over-The-Air (OTA) firmware update handler for ESP32-WROOM-32 with WiFi connectivity",
   "keywords": [
     "ota",
